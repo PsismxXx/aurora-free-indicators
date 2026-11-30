@@ -17,6 +17,7 @@ Free, open-source TradingView indicators by **Mu Dingx (木丁西)** — AuroraQ
 
 | Indicator | Version | Platform | License | Status |
 |---|---|---|---|---|
+| [Aurora GETS · Gravity-Edge Tracking System](indicators/aurora-gets/) — 极光·引力边界追踪系统 | v2.1 | TradingView | MPL-2.0 | Free, open source — released |
 | [Aurora Alpha · Multi-Dimensional System](indicators/aurora-alpha/) — 极光Alpha · 多维趋势决策系统 | v1.4 (2026-11-09) | TradingView | MPL-2.0 | Free, open source |
 | [Aurora Institutional Liquidity Engine](indicators/aurora-institutional-liquidity-engine/) — 极光 · 机构流动性结构引擎 | v1.4 | TradingView | MPL-2.0 | Free, open source, non-repaint |
 
@@ -36,6 +37,14 @@ aurora-free-indicators/
   LICENSE                  # MPL-2.0
   CONTRIBUTING.md
   indicators/
+    aurora-gets/
+      aurora-gets.pine
+      README.md
+      CHANGELOG.md
+      USAGE.md
+      USAGE.en.md
+      screenshot-channel.png
+      screenshot-dashboard.png
     aurora-alpha/
       aurora-alpha.pine
       README.md
