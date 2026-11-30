@@ -1093,7 +1093,7 @@ if barstate.islast and showCopyrightTable
                text_size  = f_copyright_font_size(copyrightFontSize))
 
     table.cell(copyrightTable, 0, 2, 
-               "© 原创策略代码 · 版权所有 (All Rights Reserved)", 
+               "开源协议 MPL-2.0 · 保留署名 (Attribution Required)", 
                text_color = #FFD700, 
                text_size  = f_copyright_font_size(copyrightFontSize))
 
