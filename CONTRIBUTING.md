@@ -6,9 +6,10 @@
 2. **One indicator = one folder** under `indicators/`, named in lowercase with hyphens, e.g. `aurora-alpha/`.
 3. Every indicator folder must have:
    - `<name>.pine` — the full source, with the MPL-2.0 header at the top
-   - `README.md` — what it does, markets, inputs, how to install
+   - `README.md` — 中文说明页：overview, markets, full inputs table, install, alerts
+   - `readme_cn.md` / `readme_en.md` — 中文 / 英文 usage guides
    - `CHANGELOG.md` — version history, newest first
-4. **English first.** Indicator names, inputs, tooltips and README headings in English. Chinese explanation may follow below.
+4. **README.md content in Chinese** (unified convention). Usage guides: `readme_cn.md` (Chinese) + `readme_en.md` (English mirror). Indicator names, input labels and code tooltips follow the source file.
 5. **No repaint / no future function** for free indicators, unless the README says otherwise and explains why.
 6. **No secrets.** No API keys, no TradingView usernames/passwords, no private links.
 
@@ -18,7 +19,7 @@ Tag per indicator, not per repo:
 
 ```
 aurora-alpha-v1.4.0
-aurora-institutional-liquidity-engine-v1.4.0
+aurora-session-hunter-v2.0.0
 ```
 
 Bump the version in the `.pine` header, the folder README, and the folder CHANGELOG in the same commit.

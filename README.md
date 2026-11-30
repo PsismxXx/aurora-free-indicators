@@ -1,36 +1,35 @@
-# Aurora Free Indicators | 极光免费指标
+# 极光免费指标集（Aurora Free Indicators）
 
-Free, open-source TradingView indicators by **Mu Dingx (木丁西)** — AuroraQuant Lab.
+**木丁西（Mu Dingx）** 的免费开源 TradingView 指标合集 —— 极光量化实验室（AuroraQuant Lab）。
 
-免费开源 TradingView 指标合集，作者木丁西（Mu Dingx），极光量化实验室。
+- 实验室 / Lab：https://aqlab.667188.xyz/
+- 指标总览：https://aqlab.667188.xyz/indicators/overview/
+- OpenMarket：https://openmarket.xyz/chart/user/Mu_Dingx
+- Telegram：https://t.me/Mu_Dingx
+- 邮箱：PrismPioneer@proton.me
 
-- Lab / 实验室：https://aqlab.667188.xyz/
-- Indicators overview / 指标总览：https://aqlab.667188.xyz/indicators/overview/
-- OpenMarket: https://openmarket.xyz/chart/user/Mu_Dingx
-- Telegram: https://t.me/Mu_Dingx
-- Email: PrismPioneer@proton.me
+> 仅供研究参考，不构成投资建议。
+> 商业指标不在本仓库，详见实验室指标总览。
 
-> Research only. Not investment advice. 仅供研究，不构成投资建议。
-> Commercial indicators are **not** in this repo. 商业指标不在本仓库，见实验室指标总览。
+## 指标一览
 
-## Indicators / 指标一览
-
-| Indicator | Version | Platform | License | Status |
+| 指标 | 版本 | 平台 | 协议 | 状态 |
 |---|---|---|---|---|
-| [Aurora GETS · Gravity-Edge Tracking System](indicators/aurora-gets/) — 极光·引力边界追踪系统 | v2.1 | TradingView | MPL-2.0 | Free, open source — released |
-| [Aurora Alpha · Multi-Dimensional Trend Decision System](indicators/aurora-alpha/) — 极光Alpha·多维趋势决策系统 | v1.4 (2026-11-09) | TradingView | MPL-2.0 | Free, open source — released |
-| [Aurora Session Hunter · Global Institutional Session & Liquidity-Sweep Engine](indicators/aurora-session-hunter/) — 极光·全球机构时段猎手 Pro | v2.0 (2026-11-30) | TradingView | MPL-2.0 | Free, open source — released |
-| [Aurora Institutional Liquidity Engine](indicators/aurora-institutional-liquidity-engine/) — 极光 · 机构流动性结构引擎 | v1.4 | TradingView | MPL-2.0 | Free, open source, non-repaint |
+| [极光·引力边界追踪系统（Aurora GETS）](indicators/aurora-gets/) | v2.1 | TradingView | MPL-2.0 | 免费开源 — 已发布 |
+| [极光Alpha·多维趋势决策系统](indicators/aurora-alpha/) | v1.4（2026-11-09） | TradingView | MPL-2.0 | 免费开源 — 已发布 |
+| [极光·全球机构时段猎手 Pro（Aurora Session Hunter）](indicators/aurora-session-hunter/) | v2.0（2026-11-30） | TradingView | MPL-2.0 | 免费开源 — 已发布 |
 
-## How to use / 使用方法
+每个指标一个文件夹，内含：指标源码（`.pine`）、`README.md`（中文说明页）、`readme_cn.md`（中文使用说明）、`readme_en.md`（英文使用说明）、`CHANGELOG.md` 与截图。
 
-1. Open the indicator folder, copy the `.pine` file.
-2. In TradingView, open **Pine Editor → New**, paste the code, click **Add to chart**.
-3. Or publish it yourself as **Public + Open** on TradingView — see [docs/HOW-TO-USE.md](docs/HOW-TO-USE.md).
+## 使用方法
 
-No download, no plugin, no account needed to read the code. 代码直接可读，不用下载插件。
+1. 打开对应指标文件夹，复制 `.pine` 文件全部内容；
+2. 在 TradingView 打开 **Pine 编辑器 → 新建**，粘贴代码，点击 **添加到图表**；
+3. 也可以自行发布为 **Public + Open** —— 步骤见 [docs/HOW-TO-USE.md](docs/HOW-TO-USE.md)。
 
-## Repo structure / 仓库结构
+代码直接可读，无需下载插件、无需账号。详细使用与调参说明见各指标文件夹内的 `readme_cn.md` / `readme_en.md`。
+
+## 仓库结构
 
 ```
 aurora-free-indicators/
@@ -40,49 +39,41 @@ aurora-free-indicators/
   indicators/
     aurora-gets/
       aurora-gets.pine
-      README.md
+      README.md            # 中文说明页
       CHANGELOG.md
-      USAGE.md
-      USAGE.en.md
+      readme_cn.md         # 中文使用说明
+      readme_en.md         # 英文使用说明
       screenshot-channel.png
       screenshot-dashboard.png
     aurora-alpha/
       aurora-alpha.pine
       README.md
       CHANGELOG.md
-      USAGE.md
-      USAGE.en.md
+      readme_cn.md
+      readme_en.md
       screenshot.png
     aurora-session-hunter/
       aurora-session-hunter.pine
       README.md
       CHANGELOG.md
-      USAGE.md
-      USAGE.en.md
+      readme_cn.md
+      readme_en.md
       screenshot.png
-    aurora-institutional-liquidity-engine/
-      aurora-institutional-liquidity-engine.pine
-      README.md
-      CHANGELOG.md
   docs/
-    HOW-TO-USE.md          # TradingView install + publish steps
-    ADD-NEW-INDICATOR.md   # How to add the 3rd free indicator
+    HOW-TO-USE.md          # TradingView 安装 + 发布步骤
+    ADD-NEW-INDICATOR.md   # 如何新增一个免费指标
 ```
 
-One repo for all free indicators. Each indicator is one folder, with its own README and CHANGELOG, and its own version tag — e.g. `aurora-alpha-v1.4.0`.
+一个仓库放全部免费指标。一个指标一个文件夹，各自有 README / CHANGELOG / 版本 Tag（如 `aurora-alpha-v1.4.0`）。
 
-一个仓库放全部免费指标。一个指标一个文件夹，各自有 README / CHANGELOG / 版本 Tag。
+## 新增指标
 
-## Adding a new indicator / 新增指标
+见 [docs/ADD-NEW-INDICATOR.md](docs/ADD-NEW-INDICATOR.md)：复制一个指标文件夹并改名，补齐 README（中文）/ readme_cn / readme_en / CHANGELOG，在上表加一行，并打 Tag `名称-vX.Y.Z`。
 
-See [docs/ADD-NEW-INDICATOR.md](docs/ADD-NEW-INDICATOR.md). Copy one indicator folder, rename it, update its README / CHANGELOG, add one row to the table above, and tag it `name-vX.Y.Z`.
+## 许可证
 
-## License / 许可
+Mozilla 公共许可协议 2.0（MPL-2.0，保留署名）—— 见 [LICENSE](LICENSE)。
 
-Mozilla Public License 2.0 — see [LICENSE](LICENSE).
+## 免责声明
 
-## Disclaimer / 免责声明
-
-Indicators are tools for research and education. They do not guarantee profit. Trading leveraged crypto / futures is high-risk. Past signals do not predict future results.
-
-指标仅为研究与教育工具，不保证盈利。杠杆交易高风险，过往信号不代表未来表现。
+本仓库指标仅为研究与教育工具，不保证盈利。加密货币 / 期货杠杆交易风险极高，过往信号不代表未来表现。所有点位与信号仅供参考，不构成投资建议，盈亏自负。

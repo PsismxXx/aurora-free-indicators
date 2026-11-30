@@ -1,95 +1,98 @@
-# Aurora Alpha · Multi-Dimensional Trend Decision System | 极光Alpha·多维趋势决策系统
+# 极光Alpha·多维趋势决策系统（Aurora Alpha）
 
-**Version:** v1.4 (2026-11-09)
-**Platform:** TradingView (Pine Script v5)
-**License:** MPL-2.0
-**Price:** Free, open source
-**Markets:** crypto · index futures (NQ/ES/HSI) · commodity futures (gold / crude / copper)
+**版本：** v1.4（2026-11-09）
+**平台：** TradingView（Pine Script v5）
+**协议：** MPL-2.0（保留署名）
+**价格：** 免费开源
+**适用市场：** 加密货币 · 指数期货（NQ/ES/HSI）· 商品期货（黄金 / 原油 / 铜）
 
-> Weighted-smoothed pivot points + adaptive ATR trend engine, wrapped in an aurora-glow UI.
 > 加权平滑枢轴点 + 自适应 ATR 核心趋势引擎，极光发光视觉呈现。
-> Catches the trend burst (let profits run) and steps aside in chop (avoid the grinder).
 > 趋势爆发时紧咬利润，无序震荡时规避绞肉机。
 
-## Screenshot
+## 截图
 
 ![Aurora Alpha](screenshot.png)
 
-## What it does
+## 功能特性
 
-- **Aurora trailing stop** — cyan (long) / magenta (short) glowing orbit that only ratchets forward. 多头青 / 空头品红发光轨道，移动止损只前进不后退。
-- **Anti-wick & de-noise core** — pivot computed from close (optional) + spike filter caps single-bar ATR blow-up. 收盘价枢轴（可选）+ 单 K 异常波动过滤，防插针防爆仓。
-- **Multi-dimensional resonance** — volume-breakout + higher-timeframe EMA200 filters gate the strong signals. 成交量异动 + 大级别 EMA200 共振过滤强买卖信号。
-- **Dynamic TP1 / TP2** — 1R / 1.5R reward lines auto-plotted from the entry risk. 按入场风险自动生成 1R/1.5R 分批止盈线。
-- **Chop warning** — ADX<20 paints a grey background to tell you to stand down. ADX<20 灰色背景提示震荡观望。
-- **Fixed-risk sizing formula** included in the guide. 附固定风险仓位公式。
+- **极光移动止损** — 多头青 / 空头品红发光轨道，只前进不后退。
+- **防插针与降噪核心** — 收盘价枢轴（可选）+ 单 K 异常波动过滤，防插针防爆仓。
+- **多维共振** — 成交量异动 + 大级别 EMA200 过滤，甄别强买卖信号。
+- **动态 TP1 / TP2** — 按入场风险自动生成 1R / 1.5R 分批止盈线。
+- **震荡预警** — ADX<20 时灰色背景提示震荡观望。
+- **固定风险仓位公式** — 见使用说明。
 
-## Install
+## 安装
 
-1. Copy `aurora-alpha.pine` (full source, MPL-2.0 header included).
-2. TradingView → **Pine Editor → New** → paste → **Add to chart**.
-3. Set chart background to **dark (Solid Dark)** for the best aurora-glow look.
-   Per-market parameter tuning + trade discipline: [USAGE.md](USAGE.md) · [English: USAGE.en.md](USAGE.en.md).
+1. 复制 `aurora-alpha.pine`（完整源码，含 MPL-2.0 头部）；
+2. TradingView → **Pine 编辑器 → 新建** → 粘贴 → **添加到图表**；
+3. 建议将图表背景设为**深色（纯黑）**以获得最佳极光发光效果。
+   分市场调参 + 交易纪律：[readme_cn.md](readme_cn.md) · [英文版 readme_en.md](readme_en.md)。
 
-## Inputs
+## 输入参数
 
-Defaults extracted directly from the source. Tuning rationale per market is in [USAGE.md](USAGE.md).
+默认值直接摘自源码。分市场调参依据见 [readme_cn.md](readme_cn.md)。
 
-### Base settings
-| Input | Default | Notes |
+### 基础设置
+
+| 输入 | 默认值 | 说明 |
 |---|---|---|
-| Pivot period | `2` | 1–50. Pivot left/right confirmation bars |
-| ATR factor | `3.0` | ≥1.0, step 0.1. SuperTrend-style multiplier |
-| ATR period | `10` | ≥1 |
+| 枢轴周期 | `2` | 1–50，枢轴左/右确认 K 线数 |
+| ATR 因子 | `3.0` | ≥1.0，步进 0.1，SuperTrend 式倍数 |
+| ATR 周期 | `10` | ≥1 |
 
-### Anti-wick / de-noise
-| Input | Default | Notes |
+### 防插针 / 降噪
+
+| 输入 | 默认值 | 说明 |
 |---|---|---|
-| Compute pivots from close | `off` | on = ignore long-wick spikes |
-| Spike filter (single-bar) | `on` | caps one-bar TR at a multiple of its SMA |
-| Single-bar tolerance cap (×mean) | `3.0` | ≥1.0 |
-| Dynamic ATR factor | `off` | auto-tighten/loosen the multiplier with volatility |
+| 收盘价计算枢轴 | `关` | 开 = 忽略长影线插针 |
+| 插针过滤（单K） | `开` | 用其 SMA 的倍数上限约束单根 K 线 TR |
+| 单K容差上限（×均值） | `3.0` | ≥1.0 |
+| 动态 ATR 因子 | `关` | 随波动自动收紧/放松倍数 |
 
-### Signal filters
-| Input | Default | Notes |
+### 信号过滤
+
+| 输入 | 默认值 | 说明 |
 |---|---|---|
-| Volume-breakout verification | `off` | require volume > N× the 20-bar mean |
-| Breakout volume multiple | `1.5` | ≥1.0 |
-| Higher-timeframe trend resonance | `off` | gate signals against a higher-TF EMA200 |
-| Higher-timeframe | `240` (4H) | e.g. `D`, `144`, `60` |
+| 成交量突破验证 | `关` | 要求成交量 > N×20 根均量 |
+| 突破成交量倍数 | `1.5` | ≥1.0 |
+| 大级别趋势共振 | `关` | 用高周期 EMA200 过滤信号 |
+| 大级别周期 | `240`（4H） | 如 `D`、`144`、`60` |
 
-### Visuals & risk
-| Input | Default | Notes |
+### 视觉与风控
+
+| 输入 | 默认值 | 说明 |
 |---|---|---|
-| Show chop background (ADX<20) | `on` | grey = stand down |
-| Show dynamic TP lines (1R/1.5R) | `on` | |
-| Show pivot H/L markers | `off` | |
-| Show pivot midline | `off` | |
-| Show S/R dots | `off` | |
+| 显示震荡背景（ADX<20） | `开` | 灰色 = 观望 |
+| 显示动态止盈线（1R/1.5R） | `开` | |
+| 显示枢轴高/低标记 | `关` | |
+| 显示枢轴中轴线 | `关` | |
+| 显示 S/R 圆点 | `关` | |
 
-### Colors & appearance
-| Input | Default | Notes |
+### 颜色与外观
+
+| 输入 | 默认值 | 说明 |
 |---|---|---|
-| Uptrend / buy color | `#00FFFF` | aurora cyan |
-| Downtrend / sell color | `#FF00FF` | aurora magenta |
-| TP1 target line | `lime` | 1:1 reward |
-| TP2 target line | `yellow` | 1.5:1 reward |
-| Chop background color | `gray (85% trans)` | |
-| Copyright panel font size | `Normal` | `Tiny / Small / Normal / Large` |
+| 多头 / 买入颜色 | `#00FFFF` | 极光青 |
+| 空头 / 卖出颜色 | `#FF00FF` | 极光品红 |
+| TP1 目标线 | `lime` | 1:1 盈亏比 |
+| TP2 目标线 | `yellow` | 1.5:1 盈亏比 |
+| 震荡背景色 | `gray（85% 透明）` | |
+| 版权面板字号 | `Normal` | `Tiny / Small / Normal / Large`，MPL-2.0 · 保留署名 |
 
-## Alerts
+## 警报
 
-Three built-in `alertcondition`s (enable in the alert settings, fire at bar close):
+内置三个 `alertcondition`（在警报设置中启用，K 线收盘触发）：
 
-| Alert | Meaning |
+| 警报 | 含义 |
 |---|---|
-| ★ Strong Buy (filtered) | Long entry confirmed (volume / higher-TF / anti-spike all agree) |
-| ★ Strong Sell (filtered) | Short entry confirmed |
-| Underlying trend flip | The orbit just changed color — a warning, not a guaranteed trade |
+| ★ 强买（已过滤） | 多头入场确认（量能 / 大级别 / 防插针共振） |
+| ★ 强卖（已过滤） | 空头入场确认 |
+| 底层趋势翻转 | 轨道刚变色——是预警，不是必然交易 |
 
-Set alerts on the **strong** buy/sell conditions for entries; use the trend-flip one as a watch.
+入场请在**强买/强卖**条件上设警报；趋势翻转警报作为观察提醒使用。
 
-## License & disclaimer
+## 协议与免责声明
 
-Mozilla Public License 2.0 — see [LICENSE](../../LICENSE). Attribution required.
-Research and education only. Not investment advice. Crypto / futures leverage trading is high-risk; past signals do not predict future results. 仅供研究与教育，不构成投资建议。
+Mozilla 公共许可协议 2.0（MPL-2.0，保留署名）—— 见 [LICENSE](../../LICENSE)。
+仅供研究与教育，不构成投资建议。加密货币 / 期货杠杆交易风险极高，过往信号不代表未来结果。
