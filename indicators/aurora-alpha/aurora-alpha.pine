@@ -3,10 +3,9 @@
 // ══════════════════════════════════════════════════════════════════════════════
 //  ✦ 极光Alpha·多维趋势决策系统 ✦
 //  系统版本：v1.4
-//  版本日期：2026年11月09日
 //  作者：木丁西
 //  Telegram: Mu_Dingx
-//  联系方式：xmcloudless@gmail.com
+//  联系方式：PrismPioneer@proton.me
 // ──────────────────────────────────────────────────────────────────────────────
 // 【原创版权与免责声明】
 // 1. 本脚本为个人独立量化策略架构与核心算法原创成果，基于 MPL-2.0 开源协议发布。
@@ -181,7 +180,6 @@ var table copyrightTable = table.new(
 
 if barstate.islast and showCopyrightTable
     table.cell(copyrightTable, 0, 0, "✦ 极光Alpha·多维趋势决策系统 v1.4 ✦", text_color = #00E5FF, text_size  = f_copyright_font_size(copyrightFontSize))
-    table.cell(copyrightTable, 0, 1, "版本日期: 2026.11.09", text_color = color.silver, text_size  = f_copyright_font_size(copyrightFontSize))
-    table.cell(copyrightTable, 0, 2, "作者: 木丁西 | Telegram: Mu_Dingx", text_color = color.white, text_size  = f_copyright_font_size(copyrightFontSize))
-    table.cell(copyrightTable, 0, 3, "开源协议 MPL-2.0 · 保留署名 (Attribution Required)", text_color = #FFD700, text_size  = f_copyright_font_size(copyrightFontSize))
-    table.cell(copyrightTable, 0, 4, "仅供量化策略研究与辅助参考 · 不构成投资建议", text_color = color.silver, text_size  = size.tiny)
+    table.cell(copyrightTable, 0, 1, "作者: 木丁西 | Telegram: Mu_Dingx", text_color = color.white, text_size  = f_copyright_font_size(copyrightFontSize))
+    table.cell(copyrightTable, 0, 2, "开源协议 MPL-2.0 · 保留署名 (Attribution Required)", text_color = #FFD700, text_size  = f_copyright_font_size(copyrightFontSize))
+    table.cell(copyrightTable, 0, 3, "仅供量化策略研究与辅助参考 · 不构成投资建议", text_color = color.silver, text_size  = size.tiny)
