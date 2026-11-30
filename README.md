@@ -19,6 +19,7 @@ Free, open-source TradingView indicators by **Mu Dingx (木丁西)** — AuroraQ
 |---|---|---|---|---|
 | [Aurora GETS · Gravity-Edge Tracking System](indicators/aurora-gets/) — 极光·引力边界追踪系统 | v2.1 | TradingView | MPL-2.0 | Free, open source — released |
 | [Aurora Alpha · Multi-Dimensional Trend Decision System](indicators/aurora-alpha/) — 极光Alpha·多维趋势决策系统 | v1.4 (2026-11-09) | TradingView | MPL-2.0 | Free, open source — released |
+| [Aurora Session Hunter · Global Institutional Session & Liquidity-Sweep Engine](indicators/aurora-session-hunter/) — 极光·全球机构时段猎手 Pro | v2.0 (2026-11-30) | TradingView | MPL-2.0 | Free, open source — released |
 | [Aurora Institutional Liquidity Engine](indicators/aurora-institutional-liquidity-engine/) — 极光 · 机构流动性结构引擎 | v1.4 | TradingView | MPL-2.0 | Free, open source, non-repaint |
 
 ## How to use / 使用方法
@@ -47,6 +48,13 @@ aurora-free-indicators/
       screenshot-dashboard.png
     aurora-alpha/
       aurora-alpha.pine
+      README.md
+      CHANGELOG.md
+      USAGE.md
+      USAGE.en.md
+      screenshot.png
+    aurora-session-hunter/
+      aurora-session-hunter.pine
       README.md
       CHANGELOG.md
       USAGE.md
