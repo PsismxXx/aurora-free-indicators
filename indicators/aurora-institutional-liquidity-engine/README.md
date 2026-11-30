@@ -30,8 +30,9 @@
 
 ## Screenshot
 
-> TODO — add `screenshot.png` in this folder and link it here:
-> `![Institutional Liquidity Engine](screenshot.png)`
+![Institutional Liquidity Engine](screenshot.png)
+
+> Placeholder image — will be replaced with a real v1.4 chart screenshot. 占位图，待 v1.4 真实截图替换。
 
 ## Changelog
 

@@ -39,8 +39,9 @@ Full manual (Chinese): https://aqlab.667188.xyz/ — search “极光Alpha” on
 
 ## Screenshot
 
-> TODO — add `screenshot.png` in this folder and link it here:
-> `![Aurora Alpha](screenshot.png)`
+![Aurora Alpha](screenshot.png)
+
+> Placeholder image — will be replaced with a real v1.4 chart screenshot. 占位图，待 v1.4 真实截图替换。
 
 ## Changelog
 
