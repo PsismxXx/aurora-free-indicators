@@ -1,0 +1,9 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Screenshots / local notes (keep only the ones referenced in README)
+*.tmp
+*.log

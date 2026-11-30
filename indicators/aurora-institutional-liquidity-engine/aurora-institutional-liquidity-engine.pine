@@ -1,0 +1,21 @@
+// @version=6
+// Aurora Institutional Liquidity Engine v1.4
+// Author: Mu Dingx (木丁西) — AuroraQuant Lab
+// Lab: https://aqlab.667188.xyz/
+// Telegram: https://t.me/Mu_Dingx
+// Contact: PrismPioneer@proton.me
+// License: Mozilla Public License 2.0 (see LICENSE in repo root)
+// Non-repaint. Research only. Not investment advice. 非重绘，仅供研究，不构成投资建议。
+//
+// ── PLACEHOLDER — DO NOT PUBLISH THIS FILE AS-IS ──────────────────────────
+// This is a skeleton only. The real v1.4 logic is NOT in this file yet.
+// Paste your full v1.4 Pine code below, replacing everything from
+// `indicator(...)` down, keeping the header above.
+// Then update this folder's README.md (inputs / alerts) and CHANGELOG.md
+// before creating the GitHub Release / TradingView publish.
+// ────────────────────────────────────────────────────────────────────────────
+
+indicator("Aurora Institutional Liquidity Engine", shorttitle="Aurora Liquidity", overlay=true)
+
+// TODO: paste your v1.4 code here.
+plot(close, "Close (placeholder — replace with real v1.4 logic)", color=color.new(color.gray, 0))
