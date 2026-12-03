@@ -92,6 +92,12 @@
 
 入场请在**强买/强卖**条件上设警报；趋势翻转警报作为观察提醒使用。
 
+## 相关资源
+
+- 产品详情（博客）：[极光Alpha — 产品页](https://aqlab.667188.xyz/indicators/products/aurora-alpha/)
+- 使用说明书（博客）：[极光Alpha 免费指标使用说明书](https://aqlab.667188.xyz/2026/11/28/%E6%9E%81%E5%85%89Alpha-%E5%85%8D%E8%B4%B9%E6%8C%87%E6%A0%87%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E%E4%B9%A6/)
+- 免费指标库：https://aqlab.667188.xyz/indicators/free/
+
 ## 协议与免责声明
 
 Mozilla 公共许可协议 2.0（MPL-2.0，保留署名）—— 见 [LICENSE](../../LICENSE)。

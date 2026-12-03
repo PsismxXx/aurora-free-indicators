@@ -225,6 +225,11 @@
 
 - 字段说明：`side`：LONG（看涨扫荡）/ SHORT（看跌扫荡）；`grade`：STRONG / NORMAL；`target`：被扫荡的流动性池。
 
+## 相关资源
+
+- 商品介绍（博客）：[极光·全球机构时段猎手 Pro — 免费指标商品介绍](https://aqlab.667188.xyz/2026/12/01/%E6%9E%81%E5%85%89%E5%85%A8%E7%90%83%E6%9C%BA%E6%9E%84%E6%97%B6%E6%AE%B5%E7%8C%8E%E6%89%8BPro-%E5%85%8D%E8%B4%B9%E6%8C%87%E6%A0%87%E5%95%86%E5%93%81%E4%BB%8B%E7%BB%8D/)
+- 免费指标库：https://aqlab.667188.xyz/indicators/free/
+
 ## 协议与免责声明
 
 Mozilla 公共许可协议 2.0（MPL-2.0，保留署名）—— 见 [LICENSE](../../LICENSE)。
